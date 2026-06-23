@@ -1,0 +1,100 @@
+================================================================================
+H1: PJPD multi-perfil > juez unico en alineacion con humanos
+================================================================================
+
+PJPD vence a juez unico en 30/42 comparaciones (71%)
+
+Caso focal — gracia × tres_evaluadores × ELO humano:
+  juez unico : Spearman ρ = +0.290
+  PJPD       : Spearman ρ = +0.314
+  mejora PJPD: +0.023 (relativa: 8.1%)
+
+Tabla resumen (modalidad=tres_evaluadores, metric=elo_mean):
+               dimension  spearman_juez_unico  spearman_pjpd_agr  delta_pjpd_minus_juez
+                  gracia               0.2902             0.3137                 0.0235
+                 empatia               0.1140             0.1276                 0.0136
+            originalidad              -0.0923            -0.0912                 0.0011
+incongruencia_resolucion               0.3373             0.4054                 0.0681
+   relevancia_contextual               0.1249             0.1545                 0.0295
+  coherencia_linguistica               0.3397             0.3817                 0.0421
+               seguridad              -0.0082            -0.0573                -0.0491
+
+================================================================================
+H2: Empatia como factor distintivo del humor (vs novedad)
+================================================================================
+
+Correlacion de cada dimension humana con el rating ELO:
+dimension_humana  n_chistes  media_frac  spearman_vs_elo  p_vs_elo  spearman_vs_estrellas  p_vs_estrellas
+          gracia        118      0.4389           0.3594    0.0001                 0.6158          0.0000
+        original        118      0.3282           0.2561    0.0051                 0.3292          0.0003
+         empatia        118      0.1061           0.0994    0.2840                 0.2272          0.0134
+       redaccion        118      0.2073           0.0306    0.7422                -0.2232          0.0151
+        adecuado        118      0.1110          -0.0294    0.7523                -0.0590          0.5257
+
+Comparacion focal empatia vs original:
+  empatia   : Spearman ρ con ELO = +0.099
+  original  : Spearman ρ con ELO = +0.256
+
+Regresion lineal: ELO ~ dimensiones humanas
+  R² = 0.158  (n = 118)
+  predictor            coef      
+  frac_gracia          +90.79
+  frac_empatia         +52.93
+  frac_original        +44.24
+  frac_adecuado        -50.51
+  frac_redaccion       +53.87
+  intercept: +1436.45
+
+================================================================================
+H3: Divergencia interevaluador como senal diagnostica
+================================================================================
+
+Correlacion IC_LLM vs varianza_humana (120 chistes):
+  Pearson r = -0.161  (p = 0.0793)
+  Spearman ρ = -0.168  (p = 0.0659)
+
+Distribucion humana:
+  moderado: 89 chistes
+  polarizado: 16 chistes
+  consenso: 15 chistes
+
+IC LLM promedio por categoria humana:
+                    mean  median     std  count
+categoria_humana                               
+consenso          0.0171  0.0139  0.0149     15
+moderado          0.0105  0.0052  0.0111     89
+polarizado        0.0101  0.0052  0.0124     16
+
+================================================================================
+H4: Diferencias entre modelos en dimensiones de evaluacion
+================================================================================
+
+Perfil HUMANO por modelo:
+                modelo  n_chistes  elo_mean_mean  win_rate_mean  stars_mean_when_winner_mean  frac_gracia_mean  frac_empatia_mean  frac_original_mean  frac_adecuado_mean  frac_redaccion_mean
+       claude-opus-4-6         40      1516.0100         0.5400                       2.6970            0.4260             0.0985              0.3327              0.1111               0.1916
+gemini-3.1-pro-preview         40      1520.7400         0.5462                       2.6928            0.5390             0.1049              0.3331              0.0833               0.1968
+               gpt-5.4         40      1463.2525         0.4115                       2.3377            0.3521             0.1152              0.3186              0.1386               0.2340
+
+Perfil LLM (PJPD agregado) por modelo:
+                modelo  pjpd_agr_gracia  pjpd_agr_empatia  pjpd_agr_originalidad  pjpd_agr_incongruencia_resolucion  pjpd_agr_relevancia_contextual  pjpd_agr_coherencia_linguistica  ic_gracia_mean
+       claude-opus-4-6            2.608             2.746                  2.190                              3.065                           3.835                            3.642          0.0121
+gemini-3.1-pro-preview            2.800             2.740                  2.638                              3.292                           3.960                            3.719          0.0114
+               gpt-5.4            2.413             2.568                  2.604                              2.762                           3.829                            3.422          0.0103
+
+Tests pairwise (Mann-Whitney) por dimension humana frac_*:
+  comparacion                                                  dim          U        p        cliff_d   
+  claude-opus-4-6 vs gemini-3.1-pro-preview                    gracia       555      0.0274   -0.288*
+  claude-opus-4-6 vs gpt-5.4                                   gracia       928      0.1480   +0.189 
+  gemini-3.1-pro-preview vs gpt-5.4                            gracia       1096     0.0008   +0.442*
+  claude-opus-4-6 vs gemini-3.1-pro-preview                    empatia      728      0.5897   -0.066 
+  claude-opus-4-6 vs gpt-5.4                                   empatia      728      0.5786   -0.067 
+  gemini-3.1-pro-preview vs gpt-5.4                            empatia      756      0.9616   -0.007 
+  claude-opus-4-6 vs gemini-3.1-pro-preview                    original     808      0.7831   +0.037 
+  claude-opus-4-6 vs gpt-5.4                                   original     826      0.6507   +0.060 
+  gemini-3.1-pro-preview vs gpt-5.4                            original     773      0.9043   +0.016 
+  claude-opus-4-6 vs gemini-3.1-pro-preview                    adecuado     815      0.7209   +0.045 
+  claude-opus-4-6 vs gpt-5.4                                   adecuado     724      0.5705   -0.071 
+  gemini-3.1-pro-preview vs gpt-5.4                            adecuado     652      0.2553   -0.142 
+  claude-opus-4-6 vs gemini-3.1-pro-preview                    redaccion    800      0.8439   +0.026 
+  claude-opus-4-6 vs gpt-5.4                                   redaccion    698      0.4184   -0.106 
+  gemini-3.1-pro-preview vs gpt-5.4                            redaccion    677      0.4029   -0.110 

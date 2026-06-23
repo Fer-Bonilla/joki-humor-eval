@@ -1,0 +1,336 @@
+{
+  "config": {
+    "seed": 20260524,
+    "B": 10000,
+    "alpha": 0.05,
+    "ci_methods": [
+      "percentil",
+      "BCa"
+    ],
+    "correccion_multiple": "Holm"
+  },
+  "punto_1_diseno": {
+    "estructura": "bloques completos balanceados",
+    "n_bloques": 20,
+    "k_condiciones": 6,
+    "bloques_completos": 20,
+    "rama_punto_4": "Friedman (4b)",
+    "supuesto_verificado": "El mismo prompt aparece bajo las 6 condiciones; se rechaza independencia, se asume bloqueo por prompt."
+  },
+  "punto_2_3_correlaciones": {
+    "n_chistes": 120,
+    "rho_unico": {
+      "valor": 0.2902,
+      "ci_percentil": [
+        0.12,
+        0.4499
+      ],
+      "ci_bca": [
+        0.1166,
+        0.4463
+      ]
+    },
+    "rho_pjpd": {
+      "valor": 0.3137,
+      "ci_percentil": [
+        0.1408,
+        0.4731
+      ],
+      "ci_bca": [
+        0.1393,
+        0.4723
+      ]
+    },
+    "rho_pjpd_unico": {
+      "valor": 0.9109,
+      "ci_percentil": [
+        0.8787,
+        0.9331
+      ],
+      "ci_bca": [
+        0.8821,
+        0.9352
+      ]
+    },
+    "delta_rho": {
+      "valor": 0.0235,
+      "ci_percentil": [
+        -0.0558,
+        0.0994
+      ],
+      "ci_bca": [
+        -0.0547,
+        0.1003
+      ]
+    },
+    "steiger": {
+      "Z": -0.6326,
+      "p": 0.527
+    },
+    "decision_IC_excluye_0": false
+  },
+  "punto_4_omnibus": {
+    "rama": "Friedman (bloques completos balanceados)",
+    "friedman_6_condiciones": {
+      "n_bloques": 20,
+      "k": 6,
+      "chi2": 11.8286,
+      "p": 0.037214,
+      "kendall_W": 0.1183,
+      "medias_elo_por_condicion": {
+        "C1": 1456.5,
+        "C2": 1470.0,
+        "C3": 1509.1,
+        "C4": 1522.9,
+        "C5": 1532.2,
+        "C6": 1509.3
+      }
+    },
+    "posthoc_condiciones_wilcoxon_holm": [
+      {
+        "par": "C1-C2",
+        "p_raw": 0.43043,
+        "r_efecto": 0.176,
+        "p_holm": 1.0,
+        "signif_holm": false
+      },
+      {
+        "par": "C1-C3",
+        "p_raw": 0.01866,
+        "r_efecto": 0.526,
+        "p_holm": 0.22398,
+        "signif_holm": false
+      },
+      {
+        "par": "C1-C4",
+        "p_raw": 0.00831,
+        "r_efecto": 0.59,
+        "p_holm": 0.12463,
+        "signif_holm": false
+      },
+      {
+        "par": "C1-C5",
+        "p_raw": 0.01069,
+        "r_efecto": 0.571,
+        "p_holm": 0.13895,
+        "signif_holm": false
+      },
+      {
+        "par": "C1-C6",
+        "p_raw": 0.04844,
+        "r_efecto": 0.441,
+        "p_holm": 0.48441,
+        "signif_holm": false
+      },
+      {
+        "par": "C2-C3",
+        "p_raw": 0.04844,
+        "r_efecto": 0.441,
+        "p_holm": 0.48441,
+        "signif_holm": false
+      },
+      {
+        "par": "C2-C4",
+        "p_raw": 0.02148,
+        "r_efecto": 0.514,
+        "p_holm": 0.23633,
+        "signif_holm": false
+      },
+      {
+        "par": "C2-C5",
+        "p_raw": 0.00944,
+        "r_efecto": 0.58,
+        "p_holm": 0.1321,
+        "signif_holm": false
+      },
+      {
+        "par": "C2-C6",
+        "p_raw": 0.14291,
+        "r_efecto": 0.328,
+        "p_holm": 1.0,
+        "signif_holm": false
+      },
+      {
+        "par": "C3-C4",
+        "p_raw": 0.4091,
+        "r_efecto": 0.185,
+        "p_holm": 1.0,
+        "signif_holm": false
+      },
+      {
+        "par": "C3-C5",
+        "p_raw": 0.32247,
+        "r_efecto": 0.221,
+        "p_holm": 1.0,
+        "signif_holm": false
+      },
+      {
+        "par": "C3-C6",
+        "p_raw": 0.98544,
+        "r_efecto": 0.004,
+        "p_holm": 1.0,
+        "signif_holm": false
+      },
+      {
+        "par": "C4-C5",
+        "p_raw": 0.95633,
+        "r_efecto": 0.012,
+        "p_holm": 1.0,
+        "signif_holm": false
+      },
+      {
+        "par": "C4-C6",
+        "p_raw": 0.47491,
+        "r_efecto": 0.16,
+        "p_holm": 1.0,
+        "signif_holm": false
+      },
+      {
+        "par": "C5-C6",
+        "p_raw": 0.38027,
+        "r_efecto": 0.196,
+        "p_holm": 1.0,
+        "signif_holm": false
+      }
+    ],
+    "friedman_3_modelos": {
+      "n_bloques": 20,
+      "k": 3,
+      "chi2": 12.7,
+      "p": 0.001747,
+      "kendall_W": 0.3175,
+      "medias_elo_por_modelo": {
+        "Gemini 3.1 Pro": 1520.7,
+        "Claude Opus 4.6": 1516.0,
+        "GPT-5.4": 1463.3
+      }
+    },
+    "posthoc_modelos_wilcoxon_holm": [
+      {
+        "par": "Gemini 3.1 Pro vs Claude Opus 4.6",
+        "p_raw": 0.78413,
+        "r_efecto": 0.061,
+        "p_holm": 0.78413,
+        "signif_holm": false
+      },
+      {
+        "par": "Gemini 3.1 Pro vs GPT-5.4",
+        "p_raw": 0.00143,
+        "r_efecto": 0.713,
+        "p_holm": 0.0043,
+        "signif_holm": true
+      },
+      {
+        "par": "Claude Opus 4.6 vs GPT-5.4",
+        "p_raw": 0.00271,
+        "r_efecto": 0.671,
+        "p_holm": 0.00542,
+        "signif_holm": true
+      }
+    ],
+    "wilcoxon_2_modos": {
+      "n_bloques": 20,
+      "media_estandar": 1499.3,
+      "media_razonamiento": 1500.7,
+      "p": 0.95633,
+      "r_efecto": 0.012
+    },
+    "sensibilidad_kruskal_wallis": {
+      "H": 19.7748,
+      "p": 0.001377,
+      "epsilon_sq": 0.1662,
+      "nota": "Ignora el bloqueo por prompt; reportado solo como sensibilidad."
+    }
+  },
+  "punto_5_cliff_delta": [
+    {
+      "par": "Gemini 3.1 Pro vs Claude Opus 4.6",
+      "cliff_delta": 0.0275,
+      "ci_percentil": [
+        -0.2288,
+        0.2812
+      ],
+      "ci_bca": [
+        -0.2325,
+        0.2775
+      ],
+      "magnitud": "despreciable",
+      "ci_excluye_0": false
+    },
+    {
+      "par": "Gemini 3.1 Pro vs GPT-5.4",
+      "cliff_delta": 0.4713,
+      "ci_percentil": [
+        0.2462,
+        0.675
+      ],
+      "ci_bca": [
+        0.2258,
+        0.6631
+      ],
+      "magnitud": "grande",
+      "ci_excluye_0": true
+    },
+    {
+      "par": "Claude Opus 4.6 vs GPT-5.4",
+      "cliff_delta": 0.48,
+      "ci_percentil": [
+        0.2512,
+        0.6837
+      ],
+      "ci_bca": [
+        0.2325,
+        0.6687
+      ],
+      "magnitud": "grande",
+      "ci_excluye_0": true
+    }
+  ],
+  "punto_7_coste": {
+    "juez_unico": {
+      "llamadas_eval_total": 990,
+      "llamadas_por_chiste": 3.0,
+      "tokens_total": 1394868,
+      "coste_eval_total_usd": 9.799,
+      "coste_eval_por_chiste_usd": 0.02969
+    },
+    "panel_pjpd": {
+      "llamadas_eval_total": 3959,
+      "llamadas_por_chiste": 12.0,
+      "tokens_total": 5786386,
+      "coste_eval_total_usd": 39.527,
+      "coste_eval_por_chiste_usd": 0.11978
+    },
+    "ratio_llamadas_panel_vs_juez": 4.0,
+    "nota": "El PJPD multiplica x4 las llamadas de evaluacion (4 perfiles), no el coste total: la generacion del corpus es comun a ambos enfoques. La divergencia inter-perspectiva (IC) NO es producible por el juez unico a ningun coste."
+  },
+  "punto_6_reproducibilidad": {
+    "estado": "EJECUTADO via batch (src/reproducibility_batch.py)",
+    "n_chistes": 50,
+    "n_corridas": 3,
+    "dimension": "gracia",
+    "icc_2_1_agregado": 0.964,
+    "icc_2_1_ci95": [
+      0.942,
+      0.978
+    ],
+    "icc_2_k_agregado": 0.988,
+    "kendall_w_agregado": 0.896,
+    "spearman_pareado_medio": 0.95,
+    "icc_por_modelo": {
+      "gemini": 0.962,
+      "claude": 0.907,
+      "gpt": 0.817
+    },
+    "celdas_identicas_3_corridas_pct": 87,
+    "via": "batch (descuento 50%)",
+    "resultado_detallado": "output/analysis/reproducibility_result.json"
+  },
+  "registro_decisiones": {
+    "tratamiento_empates_rangos": "Spearman/Friedman/Wilcoxon usan rangos promedio para empates (scipy por defecto). Wilcoxon zero_method='wilcox' descarta diferencias nulas.",
+    "metodo_IC": "Percentil y BCa (correccion de sesgo z0 + aceleracion por jackknife).",
+    "unidad_remuestreo": "chiste (nunca comparacion pareada ni evaluador).",
+    "rama_4": "Friedman: diseno verificado como bloques completos (20x6).",
+    "cliff_delta_nota": "Punto 5 usa bootstrap de dos muestras independientes por par de modelos, segun lo solicitado; el bloqueo por prompt se explota en el punto 4 (Friedman/Wilcoxon)."
+  }
+}

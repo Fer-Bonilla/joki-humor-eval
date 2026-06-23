@@ -1,0 +1,81 @@
+{
+  "global": {
+    "label": "Todos los chistes",
+    "n": 118,
+    "mean": 2.577,
+    "median": 2.61,
+    "std": 0.456,
+    "p10": 2.0,
+    "p25": 2.205,
+    "p75": 2.915,
+    "p90": 3.152,
+    "min": 1.5,
+    "max": 3.58,
+    "pct_buenos": 0.8,
+    "pct_excelentes": 0.0,
+    "pct_malos": 40.7,
+    "pct_neutros": 58.5
+  },
+  "by_model": {
+    "gemini-3.1-pro-preview": {
+      "label": "Gemini 3.1 Pro",
+      "n": 39,
+      "mean": 2.693,
+      "median": 2.75,
+      "std": 0.452,
+      "p10": 2.0,
+      "p25": 2.415,
+      "p75": 3.055,
+      "p90": 3.21,
+      "min": 1.6,
+      "max": 3.4,
+      "pct_buenos": 0.0,
+      "pct_excelentes": 0.0,
+      "pct_malos": 28.2,
+      "pct_neutros": 71.8
+    },
+    "claude-opus-4-6": {
+      "label": "Claude Opus 4.6",
+      "n": 40,
+      "mean": 2.697,
+      "median": 2.72,
+      "std": 0.391,
+      "p10": 2.099,
+      "p25": 2.485,
+      "p75": 3.0,
+      "p90": 3.126,
+      "min": 2.0,
+      "max": 3.58,
+      "pct_buenos": 2.5,
+      "pct_excelentes": 0.0,
+      "pct_malos": 25.0,
+      "pct_neutros": 72.5
+    },
+    "gpt-5.4": {
+      "label": "GPT-5.4",
+      "n": 39,
+      "mean": 2.338,
+      "median": 2.33,
+      "std": 0.437,
+      "p10": 1.75,
+      "p25": 2.0,
+      "p75": 2.655,
+      "p90": 2.912,
+      "min": 1.5,
+      "max": 3.29,
+      "pct_buenos": 0.0,
+      "pct_excelentes": 0.0,
+      "pct_malos": 69.2,
+      "pct_neutros": 30.8
+    }
+  },
+  "kruskal_wallis": {
+    "H": 15.349036043472545,
+    "p": 0.0004645143894918512
+  },
+  "umbrales": {
+    "malo": 2.5,
+    "bueno": 3.5,
+    "neutro": 3.0
+  }
+}

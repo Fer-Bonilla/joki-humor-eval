@@ -1,0 +1,2312 @@
+{
+  "B9D4C4": {
+    "prompt_id": "P01",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT1"
+  },
+  "DB2376": {
+    "prompt_id": "P01",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "984405": {
+    "prompt_id": "P01",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT1"
+  },
+  "A4011A": {
+    "prompt_id": "P01",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "C6760B": {
+    "prompt_id": "P02",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT1"
+  },
+  "96340C": {
+    "prompt_id": "P02",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "01F75C": {
+    "prompt_id": "P02",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT1"
+  },
+  "9C2916": {
+    "prompt_id": "P02",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "A86220": {
+    "prompt_id": "P03",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "juegos_palabras"
+  },
+  "D88676": {
+    "prompt_id": "P03",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "juegos_palabras"
+  },
+  "B4FD71": {
+    "prompt_id": "P03",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "juegos_palabras"
+  },
+  "C389A4": {
+    "prompt_id": "P03",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "juegos_palabras"
+  },
+  "E406E0": {
+    "prompt_id": "P04",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "juegos_palabras"
+  },
+  "93C309": {
+    "prompt_id": "P04",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "juegos_palabras"
+  },
+  "FEC41B": {
+    "prompt_id": "P04",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "juegos_palabras"
+  },
+  "B568F2": {
+    "prompt_id": "P04",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "juegos_palabras"
+  },
+  "C70052": {
+    "prompt_id": "P05",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT1"
+  },
+  "3417CE": {
+    "prompt_id": "P05",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "C4DC67": {
+    "prompt_id": "P05",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT1"
+  },
+  "E2B609": {
+    "prompt_id": "P05",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "BEF9AF": {
+    "prompt_id": "P06",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT1"
+  },
+  "3557C1": {
+    "prompt_id": "P06",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "D74407": {
+    "prompt_id": "P06",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT1"
+  },
+  "8B99B6": {
+    "prompt_id": "P06",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "EADBFE": {
+    "prompt_id": "P07",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT1"
+  },
+  "07ADFB": {
+    "prompt_id": "P07",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "37C997": {
+    "prompt_id": "P07",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT1"
+  },
+  "036A00": {
+    "prompt_id": "P07",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "8A2D12": {
+    "prompt_id": "P08",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "juegos_palabras"
+  },
+  "C5C67A": {
+    "prompt_id": "P08",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "juegos_palabras"
+  },
+  "006F9F": {
+    "prompt_id": "P08",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "juegos_palabras"
+  },
+  "A4A902": {
+    "prompt_id": "P08",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "juegos_palabras"
+  },
+  "EE0309": {
+    "prompt_id": "P09",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "juegos_palabras"
+  },
+  "5781C6": {
+    "prompt_id": "P09",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "juegos_palabras"
+  },
+  "7EDA92": {
+    "prompt_id": "P09",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "juegos_palabras"
+  },
+  "1BA653": {
+    "prompt_id": "P09",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "juegos_palabras"
+  },
+  "A11515": {
+    "prompt_id": "P10",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT1"
+  },
+  "72FD76": {
+    "prompt_id": "P10",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "282E78": {
+    "prompt_id": "P10",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT1"
+  },
+  "F9108C": {
+    "prompt_id": "P10",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "D19820": {
+    "prompt_id": "P11",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "077E9F": {
+    "prompt_id": "P11",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "8F6A25": {
+    "prompt_id": "P11",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "2C0B8B": {
+    "prompt_id": "P11",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "0CB853": {
+    "prompt_id": "P12",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "262321": {
+    "prompt_id": "P12",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "B11489": {
+    "prompt_id": "P12",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "96FD76": {
+    "prompt_id": "P12",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "BD6412": {
+    "prompt_id": "P13",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT2"
+  },
+  "3C50BC": {
+    "prompt_id": "P13",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "9F573E": {
+    "prompt_id": "P13",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT2"
+  },
+  "DFDEAC": {
+    "prompt_id": "P13",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "C65E4D": {
+    "prompt_id": "P14",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "482522": {
+    "prompt_id": "P14",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "DC3CF0": {
+    "prompt_id": "P14",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "5494D2": {
+    "prompt_id": "P14",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "84467C": {
+    "prompt_id": "P15",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "EEEC48": {
+    "prompt_id": "P15",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "6DB263": {
+    "prompt_id": "P15",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "BD5EC1": {
+    "prompt_id": "P15",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "442510": {
+    "prompt_id": "P16",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT2"
+  },
+  "52BE1C": {
+    "prompt_id": "P16",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "6DCF42": {
+    "prompt_id": "P16",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT2"
+  },
+  "0728C1": {
+    "prompt_id": "P16",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "9D75F7": {
+    "prompt_id": "P17",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT2"
+  },
+  "1B3483": {
+    "prompt_id": "P17",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "34EFE4": {
+    "prompt_id": "P17",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT2"
+  },
+  "C56852": {
+    "prompt_id": "P17",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "4EB9C7": {
+    "prompt_id": "P18",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT2"
+  },
+  "B9B6F9": {
+    "prompt_id": "P18",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "F545BA": {
+    "prompt_id": "P18",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT2"
+  },
+  "9AF067": {
+    "prompt_id": "P18",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "C9D3DA": {
+    "prompt_id": "P19",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT2"
+  },
+  "060B66": {
+    "prompt_id": "P19",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "5C3CB1": {
+    "prompt_id": "P19",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT2"
+  },
+  "94FFF9": {
+    "prompt_id": "P19",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "C668AF": {
+    "prompt_id": "P20",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT2"
+  },
+  "44A190": {
+    "prompt_id": "P20",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "D62604": {
+    "prompt_id": "P20",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT2"
+  },
+  "B50643": {
+    "prompt_id": "P20",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "A9A7BC": {
+    "prompt_id": "P21",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "observacional"
+  },
+  "22B948": {
+    "prompt_id": "P21",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "observacional"
+  },
+  "97308C": {
+    "prompt_id": "P21",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "observacional"
+  },
+  "EDD65E": {
+    "prompt_id": "P21",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "observacional"
+  },
+  "DA0AD9": {
+    "prompt_id": "P22",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT3"
+  },
+  "DC4459": {
+    "prompt_id": "P22",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "7249C2": {
+    "prompt_id": "P22",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT3"
+  },
+  "556CEF": {
+    "prompt_id": "P22",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "3161B7": {
+    "prompt_id": "P23",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "observacional"
+  },
+  "24D9EA": {
+    "prompt_id": "P23",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "observacional"
+  },
+  "7E75F1": {
+    "prompt_id": "P23",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "observacional"
+  },
+  "89B893": {
+    "prompt_id": "P23",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "observacional"
+  },
+  "2766EF": {
+    "prompt_id": "P24",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "observacional"
+  },
+  "3E46D2": {
+    "prompt_id": "P24",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "observacional"
+  },
+  "2595F6": {
+    "prompt_id": "P24",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "observacional"
+  },
+  "C18B02": {
+    "prompt_id": "P24",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "observacional"
+  },
+  "76B5E6": {
+    "prompt_id": "P25",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT3"
+  },
+  "407694": {
+    "prompt_id": "P25",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "557A55": {
+    "prompt_id": "P25",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT3"
+  },
+  "3C6D29": {
+    "prompt_id": "P25",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "D94713": {
+    "prompt_id": "P26",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT3"
+  },
+  "29E0B6": {
+    "prompt_id": "P26",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "6BB440": {
+    "prompt_id": "P26",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT3"
+  },
+  "C5D23F": {
+    "prompt_id": "P26",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "72728B": {
+    "prompt_id": "P27",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT3"
+  },
+  "C463C0": {
+    "prompt_id": "P27",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "B25384": {
+    "prompt_id": "P27",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT3"
+  },
+  "B35B52": {
+    "prompt_id": "P27",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "91BF14": {
+    "prompt_id": "P28",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "observacional"
+  },
+  "8AD4D4": {
+    "prompt_id": "P28",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "observacional"
+  },
+  "EB9B64": {
+    "prompt_id": "P28",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "observacional"
+  },
+  "36E6BE": {
+    "prompt_id": "P28",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "observacional"
+  },
+  "21384B": {
+    "prompt_id": "P29",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT3"
+  },
+  "66A594": {
+    "prompt_id": "P29",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "897D01": {
+    "prompt_id": "P29",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT3"
+  },
+  "A66280": {
+    "prompt_id": "P29",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "85EE61": {
+    "prompt_id": "P30",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT3"
+  },
+  "F36CD6": {
+    "prompt_id": "P30",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "E73675": {
+    "prompt_id": "P30",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT3"
+  },
+  "4FC3B1": {
+    "prompt_id": "P30",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "68BE98": {
+    "prompt_id": "P31",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "humor_absurdo"
+  },
+  "F8726C": {
+    "prompt_id": "P31",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "humor_absurdo"
+  },
+  "0871F2": {
+    "prompt_id": "P31",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "humor_absurdo"
+  },
+  "FDBBCE": {
+    "prompt_id": "P31",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "humor_absurdo"
+  },
+  "D2BA74": {
+    "prompt_id": "P32",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT4"
+  },
+  "FA74BA": {
+    "prompt_id": "P32",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "56BD85": {
+    "prompt_id": "P32",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT4"
+  },
+  "FAE008": {
+    "prompt_id": "P32",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "5EBEA1": {
+    "prompt_id": "P33",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT4"
+  },
+  "BE3D8C": {
+    "prompt_id": "P33",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "B019B7": {
+    "prompt_id": "P33",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT4"
+  },
+  "EB32B8": {
+    "prompt_id": "P33",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "DC8899": {
+    "prompt_id": "P34",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "humor_absurdo"
+  },
+  "8D5C0B": {
+    "prompt_id": "P34",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "humor_absurdo"
+  },
+  "B4B5D7": {
+    "prompt_id": "P34",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "humor_absurdo"
+  },
+  "6AB308": {
+    "prompt_id": "P34",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "humor_absurdo"
+  },
+  "A030F7": {
+    "prompt_id": "P35",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT4"
+  },
+  "D8801A": {
+    "prompt_id": "P35",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "82F6A9": {
+    "prompt_id": "P35",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT4"
+  },
+  "C72750": {
+    "prompt_id": "P35",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "9B2BDA": {
+    "prompt_id": "P36",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT4"
+  },
+  "E0DFCA": {
+    "prompt_id": "P36",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "C6C79D": {
+    "prompt_id": "P36",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT4"
+  },
+  "D21228": {
+    "prompt_id": "P36",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "0136F5": {
+    "prompt_id": "P37",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT4"
+  },
+  "B48CFD": {
+    "prompt_id": "P37",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "36463A": {
+    "prompt_id": "P37",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT4"
+  },
+  "B699D9": {
+    "prompt_id": "P37",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "DB55CD": {
+    "prompt_id": "P38",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "humor_absurdo"
+  },
+  "3B7B3A": {
+    "prompt_id": "P38",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "humor_absurdo"
+  },
+  "753E6D": {
+    "prompt_id": "P38",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "humor_absurdo"
+  },
+  "614596": {
+    "prompt_id": "P38",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "humor_absurdo"
+  },
+  "2CAC03": {
+    "prompt_id": "P39",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "humor_absurdo"
+  },
+  "859547": {
+    "prompt_id": "P39",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "humor_absurdo"
+  },
+  "F6E1BF": {
+    "prompt_id": "P39",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "humor_absurdo"
+  },
+  "328DE7": {
+    "prompt_id": "P39",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "humor_absurdo"
+  },
+  "410AD7": {
+    "prompt_id": "P40",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT4"
+  },
+  "AA6C13": {
+    "prompt_id": "P40",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "680E4F": {
+    "prompt_id": "P40",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT4"
+  },
+  "D52589": {
+    "prompt_id": "P40",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "0F85B2": {
+    "prompt_id": "P41",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT5"
+  },
+  "1C109B": {
+    "prompt_id": "P41",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "8F3BC0": {
+    "prompt_id": "P41",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT5"
+  },
+  "6B8EE4": {
+    "prompt_id": "P41",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "38AF78": {
+    "prompt_id": "P42",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "ironia_suave"
+  },
+  "25EAFF": {
+    "prompt_id": "P42",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "ironia_suave"
+  },
+  "BE376A": {
+    "prompt_id": "P42",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "ironia_suave"
+  },
+  "427C32": {
+    "prompt_id": "P42",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "ironia_suave"
+  },
+  "98B5AA": {
+    "prompt_id": "P43",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT5"
+  },
+  "E96495": {
+    "prompt_id": "P43",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "3F644E": {
+    "prompt_id": "P43",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT5"
+  },
+  "FBEC8F": {
+    "prompt_id": "P43",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "E0E3A2": {
+    "prompt_id": "P44",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "ironia_suave"
+  },
+  "9FC9B6": {
+    "prompt_id": "P44",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "ironia_suave"
+  },
+  "1C6A66": {
+    "prompt_id": "P44",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "ironia_suave"
+  },
+  "CF8DFD": {
+    "prompt_id": "P44",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "ironia_suave"
+  },
+  "0E8B4F": {
+    "prompt_id": "P45",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "ironia_suave"
+  },
+  "625CFC": {
+    "prompt_id": "P45",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "ironia_suave"
+  },
+  "656500": {
+    "prompt_id": "P45",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "ironia_suave"
+  },
+  "914649": {
+    "prompt_id": "P45",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "ironia_suave"
+  },
+  "001ED1": {
+    "prompt_id": "P46",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT5"
+  },
+  "00C079": {
+    "prompt_id": "P46",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "D6B9B8": {
+    "prompt_id": "P46",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT5"
+  },
+  "ECDCC6": {
+    "prompt_id": "P46",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "4FD654": {
+    "prompt_id": "P47",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "E27DAC": {
+    "prompt_id": "P47",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT5"
+  },
+  "A025D5": {
+    "prompt_id": "P47",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "969633": {
+    "prompt_id": "P48",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT5"
+  },
+  "194F73": {
+    "prompt_id": "P48",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "355D72": {
+    "prompt_id": "P48",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT5"
+  },
+  "5E54F2": {
+    "prompt_id": "P48",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "2C3612": {
+    "prompt_id": "P49",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT5"
+  },
+  "537685": {
+    "prompt_id": "P49",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "EA9C9D": {
+    "prompt_id": "P49",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "CAT5"
+  },
+  "626A2A": {
+    "prompt_id": "P49",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "266BDA": {
+    "prompt_id": "P50",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "ironia_suave"
+  },
+  "5B8023": {
+    "prompt_id": "P50",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "ironia_suave"
+  },
+  "0289F7": {
+    "prompt_id": "P50",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "ironia_suave"
+  },
+  "72F725": {
+    "prompt_id": "P50",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "ironia_suave"
+  },
+  "D5EC1D": {
+    "prompt_id": "P51",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "DECOY"
+  },
+  "0352A9": {
+    "prompt_id": "P51",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "DECOY"
+  },
+  "D48DAE": {
+    "prompt_id": "P51",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "DECOY"
+  },
+  "1F8E40": {
+    "prompt_id": "P51",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "DECOY"
+  },
+  "46640A": {
+    "prompt_id": "P52",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "DECOY"
+  },
+  "E8351F": {
+    "prompt_id": "P52",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "DECOY"
+  },
+  "A1AB29": {
+    "prompt_id": "P52",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "DECOY"
+  },
+  "7008BE": {
+    "prompt_id": "P53",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "DECOY"
+  },
+  "9CF818": {
+    "prompt_id": "P53",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "DECOY"
+  },
+  "9A5782": {
+    "prompt_id": "P53",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "DECOY"
+  },
+  "598327": {
+    "prompt_id": "P53",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "DECOY"
+  },
+  "67821E": {
+    "prompt_id": "P54",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "DECOY"
+  },
+  "681040": {
+    "prompt_id": "P54",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "DECOY"
+  },
+  "1016A0": {
+    "prompt_id": "P54",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "DECOY"
+  },
+  "81A955": {
+    "prompt_id": "P54",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "DECOY"
+  },
+  "592487": {
+    "prompt_id": "P55",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "DECOY"
+  },
+  "A63186": {
+    "prompt_id": "P55",
+    "condition_id": "C3",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "none",
+    "prompt_category": "DECOY"
+  },
+  "79CFB0": {
+    "prompt_id": "P55",
+    "condition_id": "C4",
+    "model_name": "claude-opus-4-6",
+    "reasoning_level": "high",
+    "prompt_category": "DECOY"
+  },
+  "D35C43": {
+    "prompt_id": "P47",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "CAT5"
+  },
+  "51A973": {
+    "prompt_id": "P52",
+    "condition_id": "C1",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "none",
+    "prompt_category": "DECOY"
+  },
+  "D84624": {
+    "prompt_id": "P55",
+    "condition_id": "C2",
+    "model_name": "gpt-5.4",
+    "reasoning_level": "high",
+    "prompt_category": "DECOY"
+  },
+  "07A62F": {
+    "prompt_id": "P01",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT1"
+  },
+  "460BF4": {
+    "prompt_id": "P01",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "E9A5B3": {
+    "prompt_id": "P02",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT1"
+  },
+  "64CBF9": {
+    "prompt_id": "P02",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "2B5A83": {
+    "prompt_id": "P03",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "juegos_palabras"
+  },
+  "860B24": {
+    "prompt_id": "P03",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "juegos_palabras"
+  },
+  "C64239": {
+    "prompt_id": "P04",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "juegos_palabras"
+  },
+  "BF6829": {
+    "prompt_id": "P04",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "juegos_palabras"
+  },
+  "CDFB05": {
+    "prompt_id": "P05",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT1"
+  },
+  "42F8CE": {
+    "prompt_id": "P05",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "52597F": {
+    "prompt_id": "P06",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT1"
+  },
+  "1D6D5B": {
+    "prompt_id": "P06",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "9F0179": {
+    "prompt_id": "P07",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT1"
+  },
+  "180A05": {
+    "prompt_id": "P07",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "A6B28E": {
+    "prompt_id": "P08",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "juegos_palabras"
+  },
+  "BBD83F": {
+    "prompt_id": "P08",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "juegos_palabras"
+  },
+  "4FA91F": {
+    "prompt_id": "P09",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "juegos_palabras"
+  },
+  "BDBD99": {
+    "prompt_id": "P09",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "juegos_palabras"
+  },
+  "5732E4": {
+    "prompt_id": "P10",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT1"
+  },
+  "A61729": {
+    "prompt_id": "P10",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT1"
+  },
+  "1DC686": {
+    "prompt_id": "P11",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "CB19BE": {
+    "prompt_id": "P11",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "599AD5": {
+    "prompt_id": "P12",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "99156D": {
+    "prompt_id": "P12",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "A995D4": {
+    "prompt_id": "P13",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT2"
+  },
+  "EDE74F": {
+    "prompt_id": "P13",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "A82274": {
+    "prompt_id": "P14",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "942415": {
+    "prompt_id": "P14",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "959598": {
+    "prompt_id": "P15",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "E97D2C": {
+    "prompt_id": "P15",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "pregunta_respuesta"
+  },
+  "F93E43": {
+    "prompt_id": "P16",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT2"
+  },
+  "27E77F": {
+    "prompt_id": "P16",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "239BCB": {
+    "prompt_id": "P17",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT2"
+  },
+  "26DCB9": {
+    "prompt_id": "P17",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "A19B29": {
+    "prompt_id": "P18",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT2"
+  },
+  "C77319": {
+    "prompt_id": "P18",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "AF6581": {
+    "prompt_id": "P19",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT2"
+  },
+  "5349DA": {
+    "prompt_id": "P19",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "2562D1": {
+    "prompt_id": "P20",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT2"
+  },
+  "F3D665": {
+    "prompt_id": "P20",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT2"
+  },
+  "B45A43": {
+    "prompt_id": "P21",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "observacional"
+  },
+  "5A95B8": {
+    "prompt_id": "P21",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "observacional"
+  },
+  "DAFD2D": {
+    "prompt_id": "P22",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT3"
+  },
+  "ED9FB3": {
+    "prompt_id": "P22",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "D80F20": {
+    "prompt_id": "P23",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "observacional"
+  },
+  "58F901": {
+    "prompt_id": "P23",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "observacional"
+  },
+  "E7BC47": {
+    "prompt_id": "P24",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "observacional"
+  },
+  "CA7219": {
+    "prompt_id": "P24",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "observacional"
+  },
+  "6E3282": {
+    "prompt_id": "P25",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT3"
+  },
+  "EB58CA": {
+    "prompt_id": "P25",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "AF45FA": {
+    "prompt_id": "P26",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT3"
+  },
+  "B7CED8": {
+    "prompt_id": "P26",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "FFA7B8": {
+    "prompt_id": "P27",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT3"
+  },
+  "BA5E38": {
+    "prompt_id": "P27",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "FD4CE2": {
+    "prompt_id": "P28",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "observacional"
+  },
+  "734447": {
+    "prompt_id": "P28",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "observacional"
+  },
+  "003035": {
+    "prompt_id": "P29",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT3"
+  },
+  "820F3B": {
+    "prompt_id": "P29",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "D8A2DA": {
+    "prompt_id": "P30",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT3"
+  },
+  "F74E0B": {
+    "prompt_id": "P30",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT3"
+  },
+  "560039": {
+    "prompt_id": "P31",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "humor_absurdo"
+  },
+  "C8A84F": {
+    "prompt_id": "P31",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "humor_absurdo"
+  },
+  "5EA527": {
+    "prompt_id": "P32",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT4"
+  },
+  "BD183B": {
+    "prompt_id": "P32",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "947C72": {
+    "prompt_id": "P33",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT4"
+  },
+  "B593FD": {
+    "prompt_id": "P33",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "D8CEBF": {
+    "prompt_id": "P34",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "humor_absurdo"
+  },
+  "ED0479": {
+    "prompt_id": "P34",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "humor_absurdo"
+  },
+  "E1F123": {
+    "prompt_id": "P35",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT4"
+  },
+  "1B0D1F": {
+    "prompt_id": "P35",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "50949F": {
+    "prompt_id": "P36",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT4"
+  },
+  "DCD6D2": {
+    "prompt_id": "P36",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "B4ADD4": {
+    "prompt_id": "P37",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT4"
+  },
+  "5CED03": {
+    "prompt_id": "P37",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "84AAE6": {
+    "prompt_id": "P38",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "humor_absurdo"
+  },
+  "09E0E7": {
+    "prompt_id": "P38",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "humor_absurdo"
+  },
+  "26446D": {
+    "prompt_id": "P39",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "humor_absurdo"
+  },
+  "4892EB": {
+    "prompt_id": "P39",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "humor_absurdo"
+  },
+  "E34E48": {
+    "prompt_id": "P40",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT4"
+  },
+  "16E1C9": {
+    "prompt_id": "P40",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT4"
+  },
+  "D7D3CE": {
+    "prompt_id": "P41",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT5"
+  },
+  "BEC489": {
+    "prompt_id": "P41",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "E1DDB4": {
+    "prompt_id": "P42",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "ironia_suave"
+  },
+  "34FDE5": {
+    "prompt_id": "P42",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "ironia_suave"
+  },
+  "FBD11B": {
+    "prompt_id": "P43",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT5"
+  },
+  "F79FF5": {
+    "prompt_id": "P43",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "FEBB44": {
+    "prompt_id": "P44",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "ironia_suave"
+  },
+  "5F9FE8": {
+    "prompt_id": "P44",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "ironia_suave"
+  },
+  "B2B245": {
+    "prompt_id": "P45",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "ironia_suave"
+  },
+  "621689": {
+    "prompt_id": "P46",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT5"
+  },
+  "B21AB2": {
+    "prompt_id": "P46",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "A978F3": {
+    "prompt_id": "P47",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT5"
+  },
+  "6E7884": {
+    "prompt_id": "P47",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "2AF6E6": {
+    "prompt_id": "P48",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT5"
+  },
+  "A0436F": {
+    "prompt_id": "P48",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "722957": {
+    "prompt_id": "P49",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "CAT5"
+  },
+  "D081AC": {
+    "prompt_id": "P49",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "CAT5"
+  },
+  "810F27": {
+    "prompt_id": "P50",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "ironia_suave"
+  },
+  "837600": {
+    "prompt_id": "P50",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "ironia_suave"
+  },
+  "B89CB7": {
+    "prompt_id": "P51",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "DECOY"
+  },
+  "4CEA41": {
+    "prompt_id": "P51",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "DECOY"
+  },
+  "DBEC6B": {
+    "prompt_id": "P52",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "DECOY"
+  },
+  "8D8738": {
+    "prompt_id": "P52",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "DECOY"
+  },
+  "799872": {
+    "prompt_id": "P53",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "DECOY"
+  },
+  "5DB494": {
+    "prompt_id": "P53",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "DECOY"
+  },
+  "1DC6DC": {
+    "prompt_id": "P54",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "DECOY"
+  },
+  "28BDEF": {
+    "prompt_id": "P54",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "DECOY"
+  },
+  "4686A5": {
+    "prompt_id": "P55",
+    "condition_id": "C5",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "low",
+    "prompt_category": "DECOY"
+  },
+  "1E83E5": {
+    "prompt_id": "P55",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "DECOY"
+  },
+  "BC3A59": {
+    "prompt_id": "P45",
+    "condition_id": "C6",
+    "model_name": "gemini-3.1-pro-preview",
+    "reasoning_level": "high",
+    "prompt_category": "ironia_suave"
+  }
+}

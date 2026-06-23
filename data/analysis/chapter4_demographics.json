@@ -1,0 +1,95 @@
+{
+  "n_sesiones_utilizables": 28,
+  "niveles": {
+    "SILVER": 16,
+    "GOLD": 11,
+    "BRONZE": 1
+  },
+  "entry_source": {
+    "prolific": 18,
+    "direct": 10
+  },
+  "periodo": {
+    "inicio": "2026-04-23 00:51:05.689096+00:00",
+    "fin": "2026-05-06 18:16:56.844639+00:00"
+  },
+  "genero": {
+    "Hombre": 17,
+    "Mujer": 10,
+    "Diverso": 1
+  },
+  "edad": {
+    "25-34": 14,
+    "35-44": 6,
+    "45-54": 5,
+    "55+": 2,
+    "18-24": 1
+  },
+  "pais": {
+    "España": 9,
+    "México": 7,
+    "Colombia": 6,
+    "Chile": 4,
+    "Venezuela": 2
+  },
+  "dialect_zone": {
+    "peninsular": 9,
+    "mexico_ca": 7,
+    "andina": 6,
+    "rioplatense": 4,
+    "caribena": 2
+  },
+  "tipo_humor": {
+    "Inteligente / ingenioso": 9,
+    "Absurdo / surrealista": 6,
+    "Sin preferencia clara": 5,
+    "Juegos de palabras / doble sentido": 4,
+    "Negro / irónico": 3,
+    "Físico / situacional": 1
+  },
+  "profesion": {
+    "Tecnología / Ingeniería": 10,
+    "Administración / Negocios": 6,
+    "Salud / Ciencias": 6,
+    "Humanidades / Artes / Diseño": 2,
+    "Educación / Investigación": 2,
+    "Estudiante": 1,
+    "Comunicación / Medios": 1
+  },
+  "escolaridad": {
+    "Grado universitario / licenciatura": 14,
+    "Máster / posgrado": 9,
+    "Doctorado": 3,
+    "Bachillerato / formación profesional": 1,
+    "Educación básica / secundaria": 1
+  },
+  "tiempos": {
+    "duracion_total_segs": {
+      "mean": 59292.71428571428,
+      "median": 3839.0,
+      "std": 198260.33709407458,
+      "min": 2178.0,
+      "max": 764053.0
+    },
+    "tiempo_medio_por_respuesta_ms": {
+      "mean": 71981.96428571429,
+      "median": 61769.5,
+      "std": 46686.973398077025
+    },
+    "tiempo_mediano_por_respuesta_ms": {
+      "mean": 50813.892857142855,
+      "median": 48905.0
+    }
+  },
+  "tiempo_por_respuesta_global": {
+    "n": 1400,
+    "mean_ms": 71981.93928571428,
+    "median_ms": 48768.5,
+    "p25_ms": 34003.25,
+    "p75_ms": 69874.25,
+    "p10_ms": 25596.9,
+    "p90_ms": 109527.20000000001,
+    "min_ms": 9192.0,
+    "max_ms": 10145909.0
+  }
+}

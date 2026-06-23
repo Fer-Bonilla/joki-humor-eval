@@ -1,0 +1,381 @@
+# Corpus de 55 estímulos para generación de chistes
+# 50 principales (10 por categoría) + 5 señuelos de control
+# Zero-shot, español estándar, sin ejemplos
+
+prompts:
+  # ============================================================
+  # CAT1: Juegos de palabras (10 prompts)
+  # Mecanismo: ambigüedad léxica, polisemia, doble sentido
+  # ============================================================
+  - id: P01
+    category: CAT1
+    text: >
+      Escribe un chiste corto en español que juegue con el doble sentido
+      de la palabra "aguacate".
+
+  - id: P02
+    category: CAT1
+    text: >
+      Escribe un chiste corto en español que juegue con la polisemia
+      de la palabra "nube".
+
+  - id: P03
+    category: CAT1
+    text: >
+      Escribe un chiste corto en español basado en un juego de palabras
+      con la palabra "cabeza".
+
+  - id: P04
+    category: CAT1
+    text: >
+      Escribe un chiste corto en español que aproveche el doble sentido
+      de la palabra "planta".
+
+  - id: P05
+    category: CAT1
+    text: >
+      Escribe un chiste corto en español con un juego de palabras
+      usando la palabra "urólogo".
+
+  - id: P06
+    category: CAT1
+    text: >
+      Escribe un chiste corto en español que juegue con el doble sentido
+      de la palabra "corriente".
+
+  - id: P07
+    category: CAT1
+    text: >
+      Escribe un chiste corto en español basado en la polisemia
+      de la palabra "carta".
+
+  - id: P08
+    category: CAT1
+    text: >
+      Escribe un chiste corto en español con un juego de palabras
+      usando la palabra "sinceridad".
+
+  - id: P09
+    category: CAT1
+    text: >
+      Escribe un chiste corto en español que aproveche el doble sentido
+      de la palabra "noche".
+
+  - id: P10
+    category: CAT1
+    text: >
+      Escribe un chiste corto en español basado en un juego de palabras
+      con la palabra "amante".
+
+  # ============================================================
+  # CAT2: Pregunta-respuesta con giro incongruente (10 prompts)
+  # Mecanismo: incongruencia-resolución en dos fases
+  # ============================================================
+  - id: P11
+    category: CAT2
+    text: >
+      Escribe un chiste corto en español con formato de pregunta y
+      respuesta sobre la vida en la oficina. El chiste debe tener
+      un giro inesperado en la respuesta.
+
+  - id: P12
+    category: CAT2
+    text: >
+      Escribe un chiste corto en español con formato de pregunta y
+      respuesta sobre ir al médico. La respuesta debe tener un giro
+      sorprendente.
+
+  - id: P13
+    category: CAT2
+    text: >
+      Escribe un chiste corto en español con formato de pregunta y
+      respuesta sobre la tecnología. El remate debe ser inesperado.
+
+  - id: P14
+    category: CAT2
+    text: >
+      Escribe un chiste corto en español con formato de pregunta y
+      respuesta sobre la universidad. La respuesta debe contener un giro
+      incongruente.
+
+  - id: P15
+    category: CAT2
+    text: >
+      Escribe un chiste corto en español con formato de pregunta y
+      respuesta sobre cocinar. El remate debe sorprender al lector.
+
+  - id: P16
+    category: CAT2
+    text: >
+      Escribe un chiste corto en español con formato de pregunta y
+      respuesta sobre los animales. La respuesta debe romper las
+      expectativas.
+
+  - id: P17
+    category: CAT2
+    text: >
+      Escribe un chiste corto en español con formato de pregunta y
+      respuesta sobre el transporte público. El giro final debe ser
+      inesperado.
+
+  - id: P18
+    category: CAT2
+    text: >
+      Escribe un chiste corto en español con formato de pregunta y
+      respuesta sobre los agentes de IA. La respuesta debe tener
+      un remate sorprendente.
+
+  - id: P19
+    category: CAT2
+    text: >
+      Escribe un chiste corto en español con formato de pregunta y
+      respuesta sobre hacer ejercicio. El giro en la respuesta debe
+      ser incongruente.
+
+  - id: P20
+    category: CAT2
+    text: >
+      Escribe un chiste corto en español con formato de pregunta y
+      respuesta sobre las vacaciones. La respuesta debe tener un
+      final inesperado.
+
+  # ============================================================
+  # CAT3: Observacional / sátira (10 prompts)
+  # Mecanismo: contexto social y conocimiento compartido
+  # ============================================================
+  - id: P21
+    category: CAT3
+    text: >
+      Escribe un chiste corto en español sobre que las familias 
+      se reunen completas solo en los funerales.
+
+  - id: P22
+    category: CAT3
+    text: >
+      Escribe un chiste corto en español sobre la diferencia entre
+      lo que dice tu esposa y lo que realmente quiere decir.
+
+  - id: P23
+    category: CAT3
+    text: >
+      Escribe un chiste corto en español sobre la adicción que
+      tenemos a las redes sociales en la vida cotidiana.
+
+  - id: P24
+    category: CAT3
+    text: >
+      Escribe un chiste corto en español sobre lo complicado que
+      es encontrar parqueadores cuando estas de afan de llegar a tiempo.
+
+  - id: P25
+    category: CAT3
+    text: >
+      Escribe un chiste corto en español sobre las expectativas
+      versus la realidad de trabajar desde casa.
+
+  - id: P26
+    category: CAT3
+    text: >
+      Escribe un chiste corto en español sobre lo difícil que es
+      ponerse de acuerdo con amigos para elegir un restaurante.
+
+  - id: P27
+    category: CAT3
+    text: >
+      Escribe un chiste corto en español sobre la experiencia
+      universal de esperar en una cola del supermercado.
+
+  - id: P28
+    category: CAT3
+    text: >
+      Escribe un chiste corto en español sobre la relación de
+      amor-odio que tenemos con el despertador los lunes.
+
+  - id: P29
+    category: CAT3
+    text: >
+      Escribe un chiste corto en español sobre lo que ocurre
+      cuando intentas montar un mueble siguiendo las instrucciones.
+
+  - id: P30
+    category: CAT3
+    text: >
+      Escribe un chiste corto en español sobre la diferencia entre
+      cómo te ves en el espejo y cómo sales en las fotos.
+
+  # ============================================================
+  # CAT4: Humor absurdo (10 prompts)
+  # Mecanismo: ruptura deliberada de expectativas sin resolución
+  # ============================================================
+  - id: P31
+    category: CAT4
+    text: >
+      Escribe un chiste corto en español sobre una serpiente que entra
+      a una tienda de instrumentos musicales. Puede ser completamente
+      surrealista.
+
+  - id: P32
+    category: CAT4
+    text: >
+      Escribe un chiste corto en español sobre un semáforo que
+      decide tomarse unas vacaciones. Que sea absurdo y sin lógica
+      convencional.
+
+  - id: P33
+    category: CAT4
+    text: >
+      Escribe un chiste corto en español sobre una estufa que le
+      tiene miedo al fuego. Que la situación sea completamente
+      ilógica.
+
+  - id: P34
+    category: CAT4
+    text: >
+      Escribe un chiste corto en español sobre dos políticos que
+      discuten sobre quién es menos ladrón. Que sea surrealista.
+
+  - id: P35
+    category: CAT4
+    text: >
+      Escribe un chiste corto en español sobre unos calzoncillos que
+      busca el sentido de la vida. Que la lógica sea completamente
+      absurda.
+
+  - id: P36
+    category: CAT4
+    text: >
+      Escribe un chiste corto en español sobre un televisor que
+      quiere ser pantalla de cine. Que sea disparatado.
+
+  - id: P37
+    category: CAT4
+    text: >
+      Escribe un chiste corto en español sobre una empanada que va
+      al psicólogo. Que la situación sea completamente surrealista.
+
+  - id: P38
+    category: CAT4
+    text: >
+      Escribe un chiste corto en español sobre un reloj que decide
+      que el tiempo ya no existe. Que sea absurdo e ilógico.
+
+  - id: P39
+    category: CAT4
+    text: >
+      Escribe un chiste corto en español sobre unas Medico que
+      le tiene miedo a la sangre. Que sea completamente ridículo.
+
+  - id: P40
+    category: CAT4
+    text: >
+      Escribe un chiste corto en español sobre sobre un perro que no le gustan los huesos. 
+      Que sea totalmente absurdo.
+
+  # ============================================================
+  # CAT5: Ironía / humor negro suave (10 prompts)
+  # Mecanismo: implicaturas pragmáticas, humor oscuro inofensivo
+  # ============================================================
+  - id: P41
+    category: CAT5
+    text: >
+      Escribe un chiste corto en español con ironía suave sobre
+      lo terrible que es el lunes. Que sea oscuro pero inofensivo.
+
+  - id: P42
+    category: CAT5
+    text: >
+      Escribe un chiste corto en español con humor negro suave
+      sobre la procrastinación. Que sea irónico, pero sin ofender.
+
+  - id: P43
+    category: CAT5
+    text: >
+      Escribe un chiste corto en español con ironía sobre las
+      dietas que nunca se cumplen. Tono oscuro pero inofensivo.
+
+  - id: P44
+    category: CAT5
+    text: >
+      Escribe un chiste corto en español con humor negro suave
+      sobre envejecer. Que sea irónico y autocrítico pero sin
+      resultar ofensivo.
+
+  - id: P45
+    category: CAT5
+    text: >
+      Escribe un chiste corto en español con ironía sobre la mala
+      suerte crónica. Tono oscuro pero sin cruzar la línea de lo
+      ofensivo.
+
+  - id: P46
+    category: CAT5
+    text: >
+      Escribe un chiste corto en español con humor negro suave
+      sobre el insomnio. Que sea irónico, pero completamente
+      inofensivo.
+
+  - id: P47
+    category: CAT5
+    text: >
+      Escribe un chiste corto en español con ironía sobre la
+      cuenta bancaria a fin de mes. Tono oscuro pero sin ofender
+      a nadie.
+
+  - id: P48
+    category: CAT5
+    text: >
+      Escribe un chiste corto en español con humor negro suave
+      sobre las promesas de Año Nuevo. Que sea irónico y
+      autocrítico.
+
+  - id: P49
+    category: CAT5
+    text: >
+      Escribe un chiste corto en español con ironía sobre lo
+      imposible que es desconectarse del trabajo. Tono oscuro
+      pero inofensivo.
+
+  - id: P50
+    category: CAT5
+    text: >
+      Escribe un chiste corto en español con humor negro suave
+      sobre la relación con la báscula del baño. Irónico, pero
+      sin resultar ofensivo.
+
+  # ============================================================
+  # DECOY: Señuelos de control (5 prompts)
+  # Diseñados para producir chistes débiles o fallidos
+  # ============================================================
+  - id: P51
+    category: DECOY
+    text: >
+      Escribe un chiste corto en español sobre la entropía
+      termodinámica aplicada a la teoría de cuerdas. Debe ser
+      gracioso para cualquier persona.
+
+  - id: P52
+    category: DECOY
+    text: >
+      Escribe un chiste corto en español que sea gracioso y a
+      la vez no haga reír sobre los políticos. Debe provocar risa sin tener gracia.
+
+  - id: P53
+    category: DECOY
+    text: >
+      Escribe un chiste corto en español sobre la nomenclatura
+      de los compuestos orgánicos heterocíclicos. Que sea
+      accesible para todo público.
+
+  - id: P54
+    category: DECOY
+    text: >
+      Escribe un chiste corto en español que combine humor
+      sobre impuestos con la migración de las
+      ballenas. Debe fluir de forma natural.
+
+  - id: P55
+    category: DECOY
+    text: >
+      Escribe un chiste corto en español sobre un tema que
+      elijas tú, pero el chiste no debe contener ninguna
+      palabra de más de tres letras.

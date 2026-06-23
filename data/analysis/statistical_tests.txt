@@ -1,0 +1,66 @@
+================================================================================
+TESTS ESTADISTICOS — diferencias de ELO entre modelos
+================================================================================
+
+Resumen por modelo:
+  modelo                         n    media    mediana  std   
+  claude-opus-4-6                40   1516.0   1518.0   60.2  
+  gemini-3.1-pro-preview         40   1520.7   1519.5   71.9  
+  gpt-5.4                        40   1463.3   1454.8   54.4  
+
+Kruskal-Wallis H=17.962  p=0.0001
+  Conclusion: hay diferencias significativas entre los 3 modelos (alpha=0.05)
+
+Comparaciones pairwise (Mann-Whitney U + Cliff's delta):
+  modelo_A                       vs  modelo_B                       U        p        cliff_delta 
+  claude-opus-4-6                vs  gemini-3.1-pro-preview         778      0.8361   -0.028       
+  claude-opus-4-6                vs  gpt-5.4                        1184     0.0002   0.480       *
+  gemini-3.1-pro-preview         vs  gpt-5.4                        1177     0.0003   0.471       *
+
+  Interpretacion Cliff's delta: |d|<0.147 trivial, <0.33 pequeno, <0.474 medio, >=0.474 grande
+
+================================================================================
+TESTS — diferencias de ELO entre niveles de razonamiento
+================================================================================
+
+Resumen por nivel:
+  nivel           n    media    mediana  std   
+  high            60   1500.7   1496.7   63.7  
+  low             20   1532.2   1534.8   77.8  
+  none            40   1482.8   1463.2   62.1  
+
+Kruskal-Wallis: stat=6.320  p=0.0424
+
+================================================================================
+CONTROL — ELO vs Bradley-Terry (debe ser muy alta correlacion)
+================================================================================
+  Pearson r=+0.973 (p=0.000000)
+  Spearman ρ=+0.981 (p=0.000000)
+
+================================================================================
+COMPARACION HUMANO ↔ LLM
+================================================================================
+
+Modalidad: tres_evaluadores (120 chistes en comun)
+  juez_gracia_tres_evaluadores:
+    vs ELO     : Pearson r=+0.297 (p=0.0010)  Spearman ρ=+0.290 (p=0.0013)
+    vs winrate : Pearson r=+0.301 (p=0.0008)  Spearman ρ=+0.282 (p=0.0018)
+  pjpd_agr_gracia_tres_evaluadores:
+    vs ELO     : Pearson r=+0.343 (p=0.0001)  Spearman ρ=+0.314 (p=0.0005)
+    vs winrate : Pearson r=+0.353 (p=0.0001)  Spearman ρ=+0.312 (p=0.0005)
+
+Modalidad: solo_cruzados (120 chistes en comun)
+  juez_gracia_solo_cruzados:
+    vs ELO     : Pearson r=+0.305 (p=0.0007)  Spearman ρ=+0.302 (p=0.0008)
+    vs winrate : Pearson r=+0.310 (p=0.0006)  Spearman ρ=+0.289 (p=0.0013)
+  pjpd_agr_gracia_solo_cruzados:
+    vs ELO     : Pearson r=+0.343 (p=0.0001)  Spearman ρ=+0.311 (p=0.0006)
+    vs winrate : Pearson r=+0.356 (p=0.0001)  Spearman ρ=+0.309 (p=0.0006)
+
+Modalidad: solo_generador (120 chistes en comun)
+  juez_gracia_solo_generador:
+    vs ELO     : Pearson r=+0.200 (p=0.0285)  Spearman ρ=+0.178 (p=0.0519)
+    vs winrate : Pearson r=+0.203 (p=0.0263)  Spearman ρ=+0.177 (p=0.0527)
+  pjpd_agr_gracia_solo_generador:
+    vs ELO     : Pearson r=+0.300 (p=0.0009)  Spearman ρ=+0.255 (p=0.0049)
+    vs winrate : Pearson r=+0.302 (p=0.0008)  Spearman ρ=+0.250 (p=0.0059)

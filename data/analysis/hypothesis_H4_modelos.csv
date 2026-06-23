@@ -1,0 +1,4 @@
+﻿modelo,n_chistes,elo_mean_mean,win_rate_mean,stars_mean_when_winner_mean,frac_gracia_mean,frac_empatia_mean,frac_original_mean,frac_adecuado_mean,frac_redaccion_mean
+claude-opus-4-6,40,1516.01,0.54,2.697,0.426,0.0985,0.3327,0.1111,0.1916
+gemini-3.1-pro-preview,40,1520.74,0.5462,2.6928,0.539,0.1049,0.3331,0.0833,0.1968
+gpt-5.4,40,1463.2525,0.4115,2.3377,0.3521,0.1152,0.3186,0.1386,0.234

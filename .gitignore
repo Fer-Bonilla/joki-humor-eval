@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+.venv/
+
+# Secretos — nunca publicar
+.env
+.env.*
+!.env.example
+
+# Logs (pueden filtrar endpoints/credenciales)
+*.log
+
+# Copias y temporales
+*.bak
+*.backup
+* - Copy.*
+*- Copy.*
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+
+# NOTA: data/ y figures/ SÍ se versionan (son los artefactos de reproducibilidad).

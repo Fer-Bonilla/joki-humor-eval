@@ -1,0 +1,148 @@
+{
+  "esquemas": [
+    {
+      "esquema": "Juez unico (1 modelo)",
+      "n_llamadas_por_chiste": 1.0,
+      "n_llamadas_total": 330,
+      "coste_usd": 3.266,
+      "coste_por_chiste_centavos": 0.99,
+      "rho_gracia": 0.3019,
+      "n_chistes": 120
+    },
+    {
+      "esquema": "Juez unico (3 modelos ensemble)",
+      "n_llamadas_por_chiste": 3.0,
+      "n_llamadas_total": 990,
+      "coste_usd": 9.799,
+      "coste_por_chiste_centavos": 2.969,
+      "rho_gracia": 0.3019,
+      "n_chistes": 120
+    },
+    {
+      "esquema": "Panel PJPD (1 modelo)",
+      "n_llamadas_por_chiste": 4.0,
+      "n_llamadas_total": 1319,
+      "coste_usd": 13.176,
+      "coste_por_chiste_centavos": 3.993,
+      "rho_gracia": 0.3107,
+      "n_chistes": 120
+    },
+    {
+      "esquema": "Panel PJPD (3 modelos ensemble)",
+      "n_llamadas_por_chiste": 12.0,
+      "n_llamadas_total": 3959,
+      "coste_usd": 39.527,
+      "coste_por_chiste_centavos": 11.978,
+      "rho_gracia": 0.3107,
+      "n_chistes": 120
+    },
+    {
+      "esquema": "Esquema completo (juez + PJPD)",
+      "n_llamadas_por_chiste": 15.0,
+      "n_llamadas_total": 4949,
+      "coste_usd": 49.326,
+      "coste_por_chiste_centavos": 14.947,
+      "rho_gracia": 0.3111,
+      "n_chistes": 120
+    }
+  ],
+  "perfiles_individuales": [
+    {
+      "perfil": "analista_estructural",
+      "n_llamadas_corpus": 330,
+      "coste_usd": 3.896,
+      "rho_con_humano": 0.3297,
+      "ratio_rho_por_dolar": 0.085
+    },
+    {
+      "perfil": "usuario_empatico",
+      "n_llamadas_corpus": 330,
+      "coste_usd": 2.934,
+      "rho_con_humano": 0.2972,
+      "ratio_rho_por_dolar": 0.101
+    },
+    {
+      "perfil": "receptor_cultural",
+      "n_llamadas_corpus": 329,
+      "coste_usd": 3.369,
+      "rho_con_humano": 0.2492,
+      "ratio_rho_por_dolar": 0.074
+    },
+    {
+      "perfil": "moderador_etico",
+      "n_llamadas_corpus": 330,
+      "coste_usd": 2.977,
+      "rho_con_humano": 0.3413,
+      "ratio_rho_por_dolar": 0.115
+    },
+    {
+      "perfil": "juez_unico",
+      "n_llamadas_corpus": 330,
+      "coste_usd": 3.266,
+      "rho_con_humano": 0.3019,
+      "ratio_rho_por_dolar": 0.092
+    }
+  ],
+  "panel_reducido_2_perfiles": [
+    {
+      "perfiles": "analista+moderado",
+      "n_llamadas": 660,
+      "coste_usd": 6.873,
+      "rho": 0.3391
+    },
+    {
+      "perfiles": "usuarioe+moderado",
+      "n_llamadas": 660,
+      "coste_usd": 5.91,
+      "rho": 0.3338
+    },
+    {
+      "perfiles": "analista+usuarioe",
+      "n_llamadas": 660,
+      "coste_usd": 6.83,
+      "rho": 0.3177
+    },
+    {
+      "perfiles": "receptor+moderado",
+      "n_llamadas": 659,
+      "coste_usd": 6.346,
+      "rho": 0.3065
+    },
+    {
+      "perfiles": "analista+receptor",
+      "n_llamadas": 659,
+      "coste_usd": 7.266,
+      "rho": 0.3027
+    },
+    {
+      "perfiles": "usuarioe+receptor",
+      "n_llamadas": 659,
+      "coste_usd": 6.303,
+      "rho": 0.271
+    }
+  ],
+  "roi": {
+    "juez_ensemble": {
+      "esquema": "Juez unico (3 modelos ensemble)",
+      "n_llamadas_por_chiste": 3.0,
+      "n_llamadas_total": 990,
+      "coste_usd": 9.799,
+      "coste_por_chiste_centavos": 2.969,
+      "rho_gracia": 0.3019,
+      "n_chistes": 120
+    },
+    "panel_pjpd_ensemble": {
+      "esquema": "Panel PJPD (3 modelos ensemble)",
+      "n_llamadas_por_chiste": 12.0,
+      "n_llamadas_total": 3959,
+      "coste_usd": 39.527,
+      "coste_por_chiste_centavos": 11.978,
+      "rho_gracia": 0.3107,
+      "n_chistes": 120
+    },
+    "delta_rho": 0.008799999999999975,
+    "coste_extra_usd": 29.728,
+    "n_llamadas_extra": 2969,
+    "coste_por_001_rho_usd": 33.78181818181828
+  }
+}

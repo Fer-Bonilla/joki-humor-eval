@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Si usa este material, por favor cítelo como se indica."
+title: "Marco de evaluación automática del humor generado por IA mediante panel de jueces LLM con roles evaluativos diferenciados"
+type: dataset
+authors:
+  - family-names: "Bonilla Suárez"
+    given-names: "Oscar Fernando"
+abstract: >-
+  Paquete de reproducibilidad de un Trabajo de Fin de Máster que evalúa humor breve en
+  español generado por IA mediante un Panel de Jueces con Perspectivas Diferenciadas
+  (PJPD) frente a un juez LLM único, contrastado con una referencia humana. Incluye
+  corpus, configuraciones experimentales, evaluaciones automáticas, datos humanos
+  agregados, código de análisis y resultados.
+keywords:
+  - "humor computacional"
+  - "modelos de lenguaje grandes"
+  - "LLM-as-a-judge"
+  - "evaluación multidimensional"
+  - "roles evaluativos diferenciados"
+license: MIT
+year: 2026

@@ -1,0 +1,321 @@
+{
+  "n_items": 50,
+  "k_corridas": 3,
+  "icc": {
+    "icc_2_1": 0.9636,
+    "icc_2_1_ci95": [
+      0.9417,
+      0.9775
+    ],
+    "icc_2_k": 0.9876,
+    "k_corridas": 3,
+    "n_items": 50,
+    "interpretacion": "excelente"
+  },
+  "kendall_w_orden": 0.8959,
+  "rho_spearman_pareado_medio": 0.9503,
+  "dispersion_por_item": [
+    {
+      "joke_id": "001ED1",
+      "media": 2.667,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "006F9F",
+      "media": 2.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "0728C1",
+      "media": 1.222,
+      "rango": 0.333,
+      "cv": 0.129
+    },
+    {
+      "joke_id": "1B0D1F",
+      "media": 1.778,
+      "rango": 0.333,
+      "cv": 0.088
+    },
+    {
+      "joke_id": "1C6A66",
+      "media": 2.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "2562D1",
+      "media": 2.889,
+      "rango": 0.333,
+      "cv": 0.054
+    },
+    {
+      "joke_id": "282E78",
+      "media": 2.778,
+      "rango": 0.333,
+      "cv": 0.057
+    },
+    {
+      "joke_id": "3557C1",
+      "media": 3.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "355D72",
+      "media": 3.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "36463A",
+      "media": 3.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "3F644E",
+      "media": 3.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "42F8CE",
+      "media": 2.444,
+      "rango": 0.333,
+      "cv": 0.064
+    },
+    {
+      "joke_id": "4686A5",
+      "media": 2.889,
+      "rango": 0.333,
+      "cv": 0.054
+    },
+    {
+      "joke_id": "4CEA41",
+      "media": 3.333,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "56BD85",
+      "media": 3.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "592487",
+      "media": 0.778,
+      "rango": 0.333,
+      "cv": 0.202
+    },
+    {
+      "joke_id": "598327",
+      "media": 2.333,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "64CBF9",
+      "media": 3.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "68BE98",
+      "media": 2.667,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "6BB440",
+      "media": 2.889,
+      "rango": 0.333,
+      "cv": 0.054
+    },
+    {
+      "joke_id": "6DB263",
+      "media": 2.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "7008BE",
+      "media": 2.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "7249C2",
+      "media": 2.333,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "72FD76",
+      "media": 2.333,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "79CFB0",
+      "media": 2.556,
+      "rango": 0.333,
+      "cv": 0.061
+    },
+    {
+      "joke_id": "810F27",
+      "media": 3.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "84AAE6",
+      "media": 2.556,
+      "rango": 0.333,
+      "cv": 0.061
+    },
+    {
+      "joke_id": "96FD76",
+      "media": 2.889,
+      "rango": 0.333,
+      "cv": 0.054
+    },
+    {
+      "joke_id": "97308C",
+      "media": 3.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "99156D",
+      "media": 3.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "9D75F7",
+      "media": 2.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "9FC9B6",
+      "media": 3.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "A0436F",
+      "media": 2.333,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "A63186",
+      "media": 1.222,
+      "rango": 0.333,
+      "cv": 0.129
+    },
+    {
+      "joke_id": "B019B7",
+      "media": 2.667,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "B11489",
+      "media": 2.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "B4ADD4",
+      "media": 2.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "B4FD71",
+      "media": 1.667,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "B699D9",
+      "media": 3.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "B9B6F9",
+      "media": 2.222,
+      "rango": 0.333,
+      "cv": 0.071
+    },
+    {
+      "joke_id": "BE376A",
+      "media": 3.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "BF6829",
+      "media": 3.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "C4DC67",
+      "media": 1.889,
+      "rango": 0.333,
+      "cv": 0.083
+    },
+    {
+      "joke_id": "DC4459",
+      "media": 3.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "E0DFCA",
+      "media": 2.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "E406E0",
+      "media": 2.333,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "EB58CA",
+      "media": 2.778,
+      "rango": 0.333,
+      "cv": 0.057
+    },
+    {
+      "joke_id": "FBD11B",
+      "media": 3.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "FBEC8F",
+      "media": 3.0,
+      "rango": 0.0,
+      "cv": 0.0
+    },
+    {
+      "joke_id": "FDBBCE",
+      "media": 2.444,
+      "rango": 0.333,
+      "cv": 0.064
+    }
+  ],
+  "cv_medio": 0.0256,
+  "rango_medio": 0.1066
+}

@@ -1,0 +1,6 @@
+﻿dimension_humana,n_chistes,media_frac,spearman_vs_elo,p_vs_elo,spearman_vs_estrellas,p_vs_estrellas
+gracia,118,0.4389,0.3594,0.0001,0.6158,0.0
+original,118,0.3282,0.2561,0.0051,0.3292,0.0003
+empatia,118,0.1061,0.0994,0.284,0.2272,0.0134
+redaccion,118,0.2073,0.0306,0.7422,-0.2232,0.0151
+adecuado,118,0.111,-0.0294,0.7523,-0.059,0.5257

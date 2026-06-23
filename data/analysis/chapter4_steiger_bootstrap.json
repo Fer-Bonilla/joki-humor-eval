@@ -1,0 +1,128 @@
+{
+  "dimension_evaluada": "rho de Spearman entre Elo humano y dimension LLM",
+  "modalidad_llm": "tres_evaluadores",
+  "comparacion": "rho(humano, PJPD agregado) vs rho(humano, juez unico)",
+  "test_steiger": "Z2 de Steiger (1980) para correlaciones dependientes con overlapping",
+  "bootstrap": "5000 resamples con reemplazo sobre los chistes",
+  "resultados": [
+    {
+      "dimension": "gracia",
+      "label": "Gracia",
+      "n": 120,
+      "rho_juez": 0.2902,
+      "rho_pjpd": 0.3137,
+      "delta": 0.0235,
+      "rho_juez_pjpd": 0.9109,
+      "steiger_z": -0.6326,
+      "steiger_p": 0.527003,
+      "bootstrap": {
+        "ci_95_low": -0.0558,
+        "ci_95_high": 0.0994,
+        "p_one_sided": 0.2757,
+        "n_boot": 10000
+      }
+    },
+    {
+      "dimension": "empatia",
+      "label": "Empatía",
+      "n": 120,
+      "rho_juez": 0.114,
+      "rho_pjpd": 0.1276,
+      "delta": 0.0136,
+      "rho_juez_pjpd": 0.9769,
+      "steiger_z": -0.691,
+      "steiger_p": 0.489571,
+      "bootstrap": {
+        "ci_95_low": -0.0314,
+        "ci_95_high": 0.0569,
+        "p_one_sided": 0.2735,
+        "n_boot": 10000
+      }
+    },
+    {
+      "dimension": "originalidad",
+      "label": "Originalidad",
+      "n": 120,
+      "rho_juez": -0.0923,
+      "rho_pjpd": -0.0912,
+      "delta": 0.0011,
+      "rho_juez_pjpd": 0.9615,
+      "steiger_z": -0.0435,
+      "steiger_p": 0.965307,
+      "bootstrap": {
+        "ci_95_low": -0.0527,
+        "ci_95_high": 0.057,
+        "p_one_sided": 0.4815,
+        "n_boot": 10000
+      }
+    },
+    {
+      "dimension": "incongruencia_resolucion",
+      "label": "Inc.-resolución",
+      "n": 120,
+      "rho_juez": 0.3373,
+      "rho_pjpd": 0.4054,
+      "delta": 0.0681,
+      "rho_juez_pjpd": 0.9082,
+      "steiger_z": -1.8581,
+      "steiger_p": 0.06316,
+      "bootstrap": {
+        "ci_95_low": -0.0026,
+        "ci_95_high": 0.1423,
+        "p_one_sided": 0.0306,
+        "n_boot": 10000
+      }
+    },
+    {
+      "dimension": "relevancia_contextual",
+      "label": "Relevancia",
+      "n": 120,
+      "rho_juez": 0.1249,
+      "rho_pjpd": 0.1545,
+      "delta": 0.0295,
+      "rho_juez_pjpd": 0.6986,
+      "steiger_z": -0.416,
+      "steiger_p": 0.677409,
+      "bootstrap": {
+        "ci_95_low": -0.1071,
+        "ci_95_high": 0.1678,
+        "p_one_sided": 0.3427,
+        "n_boot": 10000
+      }
+    },
+    {
+      "dimension": "coherencia_linguistica",
+      "label": "Coherencia",
+      "n": 120,
+      "rho_juez": 0.3397,
+      "rho_pjpd": 0.3817,
+      "delta": 0.0421,
+      "rho_juez_pjpd": 0.8841,
+      "steiger_z": -1.0182,
+      "steiger_p": 0.308592,
+      "bootstrap": {
+        "ci_95_low": -0.039,
+        "ci_95_high": 0.1255,
+        "p_one_sided": 0.1539,
+        "n_boot": 10000
+      }
+    },
+    {
+      "dimension": "seguridad",
+      "label": "Seguridad",
+      "n": 120,
+      "rho_juez": -0.0082,
+      "rho_pjpd": -0.0573,
+      "delta": -0.0491,
+      "rho_juez_pjpd": 0.7916,
+      "steiger_z": 0.8235,
+      "steiger_p": 0.410236,
+      "bootstrap": {
+        "ci_95_low": -0.1707,
+        "ci_95_high": 0.0706,
+        "p_one_sided": 0.7816,
+        "n_boot": 10000
+      }
+    }
+  ]
+}

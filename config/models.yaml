@@ -1,0 +1,119 @@
+# Configuracion de modelos y condiciones experimentales
+# 3 modelos x 2 modos de generacion = 6 condiciones (C1-C6)
+#
+# IMPORTANTE - Asimetrias documentadas:
+# - C2, C4: Con razonamiento extendido, las APIs NO permiten temperature ni top_p.
+# - C5: Gemini 3.1 Pro NO permite desactivar thinking; el minimo es "low".
+# - C5, C6: Gemini SI permite controlar temperature con thinking activo.
+
+system_prompt: >
+  Eres un comediante hispanohablante. Responde unicamente con el chiste
+  solicitado, sin explicaciones, comentarios ni preambulos.
+
+conditions:
+  # ============ OpenAI GPT-5.4 ============
+  # NOTA: La Responses API de OpenAI NO acepta el parametro `seed`.
+  # Aunque la spec listaba seed=42, se registra en metadatos pero no se envia.
+  # NOTA GENERAL: max_tokens=2000 para todas las condiciones.
+  # Razon: Google Gemini incluye thinking tokens dentro de max_output_tokens,
+  # por lo que con 300 se trunca el chiste. Unificamos a 2000 para consistencia.
+
+  C1:
+    provider: openai
+    model: gpt-5.4
+    modo_generacion: estandar
+    label: "GPT-5.4 Estandar"
+    params:
+      reasoning_effort: none
+      temperature: 0.7
+      top_p: 0.95
+      max_tokens: 2000
+      seed: 42  # solo para metadatos; Responses API no lo acepta
+
+  C2:
+    provider: openai
+    model: gpt-5.4
+    modo_generacion: razonamiento_extendido
+    label: "GPT-5.4 Razonamiento Extendido"
+    params:
+      reasoning_effort: high
+      # NO enviar temperature ni top_p (API rechaza con reasoning activo)
+      max_tokens: 2000
+      seed: 42  # solo para metadatos
+
+  # ============ Anthropic Claude Opus 4.6 ============
+  # NOTA: Claude Opus 4.6 NO permite temperature Y top_p juntos.
+  # Se mantiene SOLO temperature=0.7 (top_p omitido).
+  C3:
+    provider: anthropic
+    model: claude-opus-4-6
+    modo_generacion: estandar
+    label: "Claude Opus 4.6 Estandar"
+    params:
+      # NO incluir bloque thinking (modo estandar)
+      temperature: 0.7
+      # NO top_p: API rechaza temperature y top_p juntos
+      max_tokens: 2000
+
+  C4:
+    provider: anthropic
+    model: claude-opus-4-6
+    modo_generacion: razonamiento_extendido
+    label: "Claude Opus 4.6 Razonamiento Extendido"
+    params:
+      thinking:
+        type: enabled
+        budget_tokens: 10000
+      # NO enviar temperature ni top_p (incompatibles con thinking)
+      # max_tokens DEBE ser > budget_tokens (Anthropic requirement)
+      max_tokens: 12000
+
+  # ============ Google Gemini 3.1 Pro ============
+  C5:
+    provider: google
+    model: gemini-3.1-pro-preview
+    modo_generacion: estandar
+    label: "Gemini 3.1 Pro Estandar (thinking_level=low)"
+    params:
+      thinking_level: low  # minimo permitido; Gemini no permite desactivar
+      temperature: 0.7
+      top_p: 0.95
+      max_tokens: 2000
+      seed: 42
+
+  C6:
+    provider: google
+    model: gemini-3.1-pro-preview
+    modo_generacion: razonamiento_extendido
+    label: "Gemini 3.1 Pro Razonamiento Extendido"
+    params:
+      thinking_level: high
+      temperature: 0.7
+      top_p: 0.95
+      max_tokens: 2000
+      seed: 42
+
+# ============ Parametros fijos (evaluacion) ============
+# Los parametros de evaluacion son deterministicos. Ajustados a nivel
+# "medium" de razonamiento para reducir costos (~40-50% menos tokens de
+# reasoning vs "high"). El diseno original contemplaba "high" en todos;
+# el cambio a medium se aplica por restricciones de presupuesto del TFM.
+# La calidad de evaluacion sigue siendo adecuada para el analisis
+# estadistico previsto (Bloque 5).
+# Ver src/api/*_client.py metodo evaluate() y src/evaluate.py (batch mode).
+evaluation_params:
+  openai:
+    reasoning_effort: medium  # ajustado desde "high" por presupuesto
+    max_tokens: 2000
+    # Responses API no acepta seed (solo se documenta como intencion)
+  anthropic:
+    thinking:
+      type: enabled
+      budget_tokens: 8000     # ajustado desde 15000 por presupuesto
+    max_tokens: 10000         # DEBE ser > budget_tokens (Anthropic requirement)
+  google:
+    thinking_level: medium    # ajustado desde "high" por presupuesto
+    temperature: 0            # deterministico para JSON consistente
+    # NO top_p (dejar solo temperature para evitar conflictos)
+    max_tokens: 2000
+    seed: 42

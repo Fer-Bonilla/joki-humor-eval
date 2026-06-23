@@ -1,0 +1,197 @@
+{
+  "configs": [
+    {
+      "id": "Juez único",
+      "n_llamadas": 1,
+      "rho": 0.3019,
+      "incluye_juez": true
+    },
+    {
+      "id": "AE",
+      "n_llamadas": 1,
+      "rho": 0.3297,
+      "incluye_juez": false
+    },
+    {
+      "id": "UE",
+      "n_llamadas": 1,
+      "rho": 0.2972,
+      "incluye_juez": false
+    },
+    {
+      "id": "RC",
+      "n_llamadas": 1,
+      "rho": 0.2492,
+      "incluye_juez": false
+    },
+    {
+      "id": "ME",
+      "n_llamadas": 1,
+      "rho": 0.3413,
+      "incluye_juez": false
+    },
+    {
+      "id": "Juez único+AE",
+      "n_llamadas": 2,
+      "rho": 0.3215,
+      "incluye_juez": true
+    },
+    {
+      "id": "Juez único+UE",
+      "n_llamadas": 2,
+      "rho": 0.3106,
+      "incluye_juez": true
+    },
+    {
+      "id": "Juez único+RC",
+      "n_llamadas": 2,
+      "rho": 0.2723,
+      "incluye_juez": true
+    },
+    {
+      "id": "Juez único+ME",
+      "n_llamadas": 2,
+      "rho": 0.3175,
+      "incluye_juez": true
+    },
+    {
+      "id": "AE+UE",
+      "n_llamadas": 2,
+      "rho": 0.3177,
+      "incluye_juez": false
+    },
+    {
+      "id": "AE+RC",
+      "n_llamadas": 2,
+      "rho": 0.3027,
+      "incluye_juez": false
+    },
+    {
+      "id": "AE+ME",
+      "n_llamadas": 2,
+      "rho": 0.3391,
+      "incluye_juez": false
+    },
+    {
+      "id": "UE+RC",
+      "n_llamadas": 2,
+      "rho": 0.271,
+      "incluye_juez": false
+    },
+    {
+      "id": "UE+ME",
+      "n_llamadas": 2,
+      "rho": 0.3338,
+      "incluye_juez": false
+    },
+    {
+      "id": "RC+ME",
+      "n_llamadas": 2,
+      "rho": 0.3065,
+      "incluye_juez": false
+    },
+    {
+      "id": "Juez único+AE+UE",
+      "n_llamadas": 3,
+      "rho": 0.3158,
+      "incluye_juez": true
+    },
+    {
+      "id": "Juez único+AE+RC",
+      "n_llamadas": 3,
+      "rho": 0.3049,
+      "incluye_juez": true
+    },
+    {
+      "id": "Juez único+AE+ME",
+      "n_llamadas": 3,
+      "rho": 0.3285,
+      "incluye_juez": true
+    },
+    {
+      "id": "Juez único+UE+RC",
+      "n_llamadas": 3,
+      "rho": 0.2824,
+      "incluye_juez": true
+    },
+    {
+      "id": "Juez único+UE+ME",
+      "n_llamadas": 3,
+      "rho": 0.3239,
+      "incluye_juez": true
+    },
+    {
+      "id": "Juez único+RC+ME",
+      "n_llamadas": 3,
+      "rho": 0.2946,
+      "incluye_juez": true
+    },
+    {
+      "id": "AE+UE+RC",
+      "n_llamadas": 3,
+      "rho": 0.299,
+      "incluye_juez": false
+    },
+    {
+      "id": "AE+UE+ME",
+      "n_llamadas": 3,
+      "rho": 0.3293,
+      "incluye_juez": false
+    },
+    {
+      "id": "AE+RC+ME",
+      "n_llamadas": 3,
+      "rho": 0.3198,
+      "incluye_juez": false
+    },
+    {
+      "id": "UE+RC+ME",
+      "n_llamadas": 3,
+      "rho": 0.3014,
+      "incluye_juez": false
+    },
+    {
+      "id": "Juez único+AE+UE+RC",
+      "n_llamadas": 4,
+      "rho": 0.3041,
+      "incluye_juez": true
+    },
+    {
+      "id": "Juez único+AE+UE+ME",
+      "n_llamadas": 4,
+      "rho": 0.3238,
+      "incluye_juez": true
+    },
+    {
+      "id": "Juez único+AE+RC+ME",
+      "n_llamadas": 4,
+      "rho": 0.3146,
+      "incluye_juez": true
+    },
+    {
+      "id": "Juez único+UE+RC+ME",
+      "n_llamadas": 4,
+      "rho": 0.298,
+      "incluye_juez": true
+    },
+    {
+      "id": "AE+UE+RC+ME",
+      "n_llamadas": 4,
+      "rho": 0.3107,
+      "incluye_juez": false
+    },
+    {
+      "id": "Juez único+AE+UE+RC+ME",
+      "n_llamadas": 5,
+      "rho": 0.3111,
+      "incluye_juez": true
+    }
+  ],
+  "frontier": [
+    {
+      "id": "ME",
+      "n_llamadas": 1,
+      "rho": 0.3413
+    }
+  ]
+}

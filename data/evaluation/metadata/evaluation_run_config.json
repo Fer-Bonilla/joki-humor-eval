@@ -1,0 +1,8 @@
+{
+  "corpus_path": "output/corpus/anonymized_corpus.jsonl",
+  "mapping_path": "output/traceability/mapping.json",
+  "total_jokes": 330,
+  "total_tasks": 4950,
+  "mode": "batch",
+  "timestamp": "2026-04-24T23:24:01Z"
+}
