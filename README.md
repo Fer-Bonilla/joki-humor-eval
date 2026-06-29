@@ -55,6 +55,24 @@ ni base de datos. Ver `docs/REPRODUCIBILITY.md` para el detalle script→salida 
 **frontera de reproducibilidad** (los pasos de generación y de recolección humana se
 incluyen como procedencia, pero requieren claves/BD y no son re-ejecutables aquí).
 
+Alternativa con `pip` (entorno fijado equivalente):
+`python3.12 -m venv .venv && pip install -r requirements.txt`
+
+### Semillas y determinismo
+
+Todos los análisis son **deterministas**: las semillas aleatorias están fijadas en el
+código (y se imprimen/guardan en las salidas). Valores utilizados:
+
+| Componente | Parámetro | Valor |
+|---|---|---|
+| Bootstrap (Steiger BCa, Cliff's δ, Δρ) | semilla · iteraciones | `20260524` · `B = 10 000` |
+| Ranking Elo iterativo | semilla · K · corridas | `42` · `K = 32` · `100` |
+| Reproducibilidad (submuestra de chistes) | semilla | `20260524` |
+| Detección de idioma (validación del corpus) | semilla | `0` |
+
+Las versiones de dependencias están fijadas en `requirements.txt` (pip) y `uv.lock` (uv),
+con Python 3.12. Reejecutar los scripts reproduce exactamente los valores del documento.
+
 ## Datos de participantes y ética
 
 Solo se publican **datos humanos agregados** (rankings por chiste, comparaciones por
